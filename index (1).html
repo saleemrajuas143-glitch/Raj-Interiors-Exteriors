@@ -1,0 +1,1762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Raj Interiors & Exteriors | Chennai | Premium 3D Elevation Design – From ₹1500</title>
+<meta name="description" content="Chennai's trusted 3D elevation & interior design studio. Realistic day/night renders, custom plan-based designs, Vastu options. Pan India service. Starting ₹1500 only.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0F0F0F;
+  --bg2: #141414;
+  --bg3: #1A1A1A;
+  --cream: #F5F1E8;
+  --cream2: #EDE6D6;
+  --gold: #C9A86A;
+  --accent: #C46A42;
+  --white: #FFFFFF;
+  --muted: rgba(245,241,232,0.55);
+  --glass: linear-gradient(180deg, rgba(245,241,232,0.09), rgba(245,241,232,0.03));
+  --glass-border: rgba(255,255,255,0.11);
+  --radius: 24px;
+  --radius-sm: 16px;
+  --shadow: 0 20px 50px rgba(0,0,0,0.45);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --card-bg: #141414;
+  --text: #F5F1E8;
+  --text-inv: #0F0F0F;
+  --nav-bg: rgba(15,15,15,0.82);
+  --topbar-bg: #0A0A0A;
+  --input-bg: rgba(255,255,255,0.05);
+  --line: rgba(245,241,232,0.12);
+  --modal-bg: rgba(0,0,0,0.88);
+}
+
+/* ===== LIGHT THEME ===== */
+[data-theme="light"] {
+  --bg: #FFFEFC;
+  --bg2: #FFFFFF;
+  --bg3: #F5F1E8;
+  --cream: #1A1A1A;
+  --cream2: #2A2A2A;
+  --gold: #B8955A;
+  --muted: rgba(26,26,26,0.55);
+  --glass: linear-gradient(180deg, rgba(0,0,0,0.03), rgba(0,0,0,0.015));
+  --glass-border: rgba(0,0,0,0.08);
+  --shadow: 0 20px 50px rgba(0,0,0,0.08);
+  --card-bg: #FFFFFF;
+  --text: #1A1A1A;
+  --text-inv: #F5F1E8;
+  --nav-bg: rgba(255,254,252,0.92);
+  --topbar-bg: #1A1A1A;
+  --input-bg: rgba(0,0,0,0.04);
+  --line: rgba(0,0,0,0.08);
+  --modal-bg: rgba(0,0,0,0.55);
+}
+[data-theme="light"] body { background: var(--bg); color: var(--text); }
+[data-theme="light"] .topbar { background: var(--topbar-bg); color: rgba(255,255,255,0.8); }
+[data-theme="light"] .nav { background: var(--nav-bg); border-bottom-color: rgba(0,0,0,0.06); }
+[data-theme="light"] .logo-mark { background: #1A1A1A; color: #F5F1E8; }
+[data-theme="light"] .card { background: var(--card-bg); border-color: rgba(0,0,0,0.07); box-shadow: 0 4px 20px rgba(0,0,0,0.04); }
+[data-theme="light"] .card:hover { border-color: rgba(0,0,0,0.14); box-shadow: 0 20px 50px rgba(0,0,0,0.1); }
+[data-theme="light"] .btn-primary { background: #1A1A1A; color: #F5F1E8; box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+[data-theme="light"] .btn-primary:hover { box-shadow: 0 14px 36px rgba(0,0,0,0.2); }
+[data-theme="light"] .btn-ghost { background: rgba(0,0,0,0.04); border-color: rgba(0,0,0,0.12); color: #1A1A1A; }
+[data-theme="light"] .btn-ghost:hover { background: rgba(0,0,0,0.08); }
+[data-theme="light"] .pill { background: rgba(0,0,0,0.05); color: #1A1A1A; border-color: rgba(0,0,0,0.08); }
+[data-theme="light"] .pill.gold { background: rgba(184,149,90,0.15); color: #8B6914; border-color: rgba(184,149,90,0.3); }
+[data-theme="light"] .service-icon { background: #1A1A1A; color: #F5F1E8; }
+[data-theme="light"] .pricing-inner { background: #1A1A1A; color: #F5F1E8; }
+[data-theme="light"] .pricing-list li span { background: #F5F1E8; color: #1A1A1A; }
+[data-theme="light"] .hero-price-float { background: #1A1A1A; color: #F5F1E8; }
+[data-theme="light"] .modal-box { background: #FFFEFC; border-color: rgba(0,0,0,0.08); color: #1A1A1A; }
+[data-theme="light"] .modal { background: var(--modal-bg); }
+[data-theme="light"] input,
+[data-theme="light"] textarea,
+[data-theme="light"] select { background: var(--input-bg); border-color: rgba(0,0,0,0.1); color: #1A1A1A; }
+[data-theme="light"] input::placeholder,
+[data-theme="light"] textarea::placeholder { color: rgba(0,0,0,0.35); }
+[data-theme="light"] footer { border-top-color: rgba(0,0,0,0.08); }
+[data-theme="light"] .line { background: linear-gradient(90deg, transparent, rgba(0,0,0,0.08), transparent); }
+[data-theme="light"] .faq-item { border-bottom-color: rgba(0,0,0,0.08); }
+[data-theme="light"] .hero-visual::after { background: linear-gradient(to top, rgba(255,254,252,0.9) 0%, transparent 50%); }
+[data-theme="light"] .nav-links.open { background: rgba(255,254,252,0.98); border-bottom-color: rgba(0,0,0,0.08); }
+[data-theme="light"] .menu-toggle { background: rgba(0,0,0,0.05); border-color: rgba(0,0,0,0.1); }
+[data-theme="light"] .menu-toggle span { background: #1A1A1A; }
+[data-theme="light"] .theme-toggle { background: rgba(0,0,0,0.05); border-color: rgba(0,0,0,0.1); color: #1A1A1A; }
+[data-theme="light"] .theme-toggle:hover { background: rgba(0,0,0,0.1); }
+[data-theme="light"] .glass { background: linear-gradient(180deg, rgba(0,0,0,0.03), rgba(0,0,0,0.015)); border-color: rgba(0,0,0,0.08); }
+[data-theme="light"] .glass-strong { background: linear-gradient(180deg, rgba(0,0,0,0.04), rgba(0,0,0,0.02)); border-color: rgba(0,0,0,0.1); }
+[data-theme="light"] .stat.glass { background: rgba(0,0,0,0.03); border: 1px solid rgba(0,0,0,0.06); }
+[data-theme="light"] .service-card.glass { background: rgba(0,0,0,0.02); }
+[data-theme="light"] .badge { border-color: rgba(0,0,0,0.1); background: rgba(0,0,0,0.03); }
+[data-theme="light"] .modal-close { background: rgba(0,0,0,0.06); color: #1A1A1A; }
+[data-theme="light"] .modal-close:hover { background: rgba(0,0,0,0.12); }
+
+.theme-toggle {
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.12);
+  display: grid; place-items: center;
+  font-size: 18px;
+  transition: all 0.3s var(--ease);
+  flex-shrink: 0;
+  cursor: pointer;
+  color: var(--cream);
+}
+.theme-toggle:hover { background: rgba(255,255,255,0.14); transform: scale(1.08); }
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle .icon-moon { display: block; }
+[data-theme="light"] .theme-toggle .icon-sun { display: block; }
+[data-theme="light"] .theme-toggle .icon-moon { display: none; }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "DM Sans", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--cream);
+  line-height: 1.5;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.35s ease, color 0.35s ease;
+}
+.serif { font-family: "Instrument Serif", Georgia, serif; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; height: auto; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+ul { list-style: none; }
+
+/* ===== TOPBAR ===== */
+.topbar {
+  background: #0A0A0A;
+  color: rgba(245,241,232,0.7);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  padding: 8px 4%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.topbar a { opacity: 0.85; transition: opacity 0.2s; }
+.topbar a:hover { opacity: 1; }
+
+/* ===== NAV ===== */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 12px 4%;
+  backdrop-filter: blur(24px) saturate(1.3);
+  -webkit-backdrop-filter: blur(24px) saturate(1.3);
+  background: rgba(15,15,15,0.82);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+.logo-mark {
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  background: var(--cream);
+  color: var(--bg);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  flex-shrink: 0;
+}
+.logo-text { line-height: 1.15; }
+.logo-text strong {
+  display: block;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.logo-text span {
+  font-size: 11px;
+  opacity: 0.55;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.nav-links {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.nav-links a {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 9px 14px;
+  border-radius: 100px;
+  opacity: 0.65;
+  transition: all 0.25s var(--ease);
+}
+.nav-links a:hover, .nav-links a.active {
+  opacity: 1;
+  background: rgba(255,255,255,0.07);
+}
+.nav-cta { display: flex; gap: 8px; flex-shrink: 0; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  transition: all 0.3s var(--ease);
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+}
+.btn-primary {
+  background: var(--cream);
+  color: var(--bg);
+  box-shadow: 0 8px 24px rgba(245,241,232,0.18);
+}
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 14px 36px rgba(245,241,232,0.28);
+}
+.btn-ghost {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: var(--cream);
+}
+.btn-ghost:hover {
+  background: rgba(255,255,255,0.1);
+  transform: translateY(-2px);
+}
+.btn-gold {
+  background: linear-gradient(135deg, #D4B47A, #C9A86A);
+  color: #1A1208;
+  box-shadow: 0 8px 24px rgba(201,168,106,0.25);
+}
+.btn-gold:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 14px 36px rgba(201,168,106,0.4);
+}
+.menu-toggle {
+  display: none;
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.1);
+  place-items: center;
+  flex-direction: column;
+  gap: 5px;
+}
+.menu-toggle span {
+  display: block;
+  width: 16px; height: 1.5px;
+  background: var(--cream);
+  transition: 0.3s;
+}
+
+/* ===== PAGE SYSTEM ===== */
+.page { display: none; min-height: 70vh; }
+.page.active { display: block; animation: pageIn 0.55s var(--ease) both; }
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== GLASS / CARDS ===== */
+.glass {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(20px) saturate(1.2);
+  -webkit-backdrop-filter: blur(20px) saturate(1.2);
+}
+.glass-strong {
+  background: linear-gradient(180deg, rgba(245,241,232,0.11), rgba(245,241,232,0.04));
+  border: 1px solid rgba(255,255,255,0.13);
+  backdrop-filter: blur(28px) saturate(1.3);
+  -webkit-backdrop-filter: blur(28px) saturate(1.3);
+}
+.card {
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--bg2);
+  border: 1px solid rgba(255,255,255,0.07);
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease), border-color 0.3s;
+  cursor: pointer;
+  will-change: transform;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.015);
+  box-shadow: 0 28px 60px rgba(0,0,0,0.5), 0 0 0 1px rgba(245,241,232,0.12);
+  border-color: rgba(245,241,232,0.18);
+}
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+.card:hover img { transform: scale(1.06); }
+.card-body { padding: 18px; }
+.pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 4px 11px;
+  border-radius: 100px;
+  background: rgba(245,241,232,0.1);
+  color: var(--cream);
+  border: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 8px;
+}
+.pill.gold { background: rgba(201,168,106,0.18); color: #E8D5A8; border-color: rgba(201,168,106,0.3); }
+
+/* ===== TILT / MAGNETIC ===== */
+.tilt {
+  transform-style: preserve-3d;
+  transition: transform 0.15s ease-out;
+}
+.float-lift {
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
+}
+.float-lift:hover, .float-lift:focus-visible {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.4);
+}
+
+/* ===== HERO ===== */
+.hero {
+  padding: 32px 4% 40px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 28px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero-glow {
+  position: absolute;
+  top: -120px; left: 50%;
+  transform: translateX(-50%);
+  width: min(900px, 100%);
+  height: 500px;
+  background: radial-gradient(ellipse at center, rgba(245,241,232,0.11), transparent 65%);
+  pointer-events: none;
+  filter: blur(30px);
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 100px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.05);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.badge-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: #34D399;
+  box-shadow: 0 0 10px rgba(52,211,153,0.7);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse { 50% { opacity: 0.5; } }
+.hero h1 {
+  font-family: "Instrument Serif", serif;
+  font-size: clamp(36px, 5.5vw, 68px);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  margin: 20px 0 16px;
+}
+.hero h1 .italic { font-style: italic; opacity: 0.88; }
+.hero-desc {
+  max-width: 46ch;
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.65;
+  margin-bottom: 28px;
+}
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  max-width: 480px;
+  margin-top: 28px;
+}
+.stat {
+  border-radius: 16px;
+  padding: 14px 16px;
+}
+.stat strong {
+  display: block;
+  font-family: "Instrument Serif", serif;
+  font-size: 24px;
+  line-height: 1;
+}
+.stat span {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.55;
+  margin-top: 4px;
+  display: block;
+}
+.hero-visual {
+  position: relative;
+  border-radius: 32px;
+  overflow: hidden;
+  height: 560px;
+  box-shadow: var(--shadow);
+}
+.hero-visual img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.hero-visual::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(15,15,15,0.75) 0%, transparent 50%);
+  pointer-events: none;
+}
+.hero-visual-card {
+  position: absolute;
+  bottom: 20px; left: 20px; right: 20px;
+  z-index: 2;
+  display: flex; gap: 12px;
+}
+.hero-price-float {
+  position: absolute;
+  top: 20px; left: 20px;
+  z-index: 2;
+  background: var(--cream);
+  color: var(--bg);
+  padding: 10px 18px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
+
+/* ===== SECTIONS ===== */
+.section { padding: 64px 4%; }
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+.section-label {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.5;
+  margin-bottom: 10px;
+}
+.section-head h2 {
+  font-family: "Instrument Serif", serif;
+  font-size: clamp(28px, 4vw, 48px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.section-head h2 .italic { font-style: italic; opacity: 0.75; }
+.section-head p {
+  max-width: 36ch;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* ===== GRID ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+/* ===== SERVICE CARD ===== */
+.service-card {
+  border-radius: 22px;
+  padding: 26px;
+  transition: transform 0.35s var(--ease), box-shadow 0.35s;
+}
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.35);
+}
+.service-icon {
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  background: var(--cream);
+  color: var(--bg);
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+.service-card h3 {
+  font-family: "Instrument Serif", serif;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.service-card p {
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+.service-price {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+.service-points li {
+  font-size: 12.5px;
+  opacity: 0.8;
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.service-points li::before {
+  content: "✓";
+  color: var(--cream);
+  font-weight: 700;
+}
+
+/* ===== PRICING HIGHLIGHT ===== */
+.pricing-box {
+  border-radius: 32px;
+  padding: 1px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.16), rgba(255,255,255,0.04));
+  max-width: 520px;
+}
+.pricing-inner {
+  border-radius: 31px;
+  background: var(--cream);
+  color: var(--bg);
+  padding: 32px;
+}
+.pricing-inner .price {
+  font-family: "Instrument Serif", serif;
+  font-size: 52px;
+  line-height: 1;
+}
+.pricing-list li {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  opacity: 0.85;
+}
+.pricing-list li span {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--cream);
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+/* ===== MODAL ===== */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(0,0,0,0.88);
+  backdrop-filter: blur(8px);
+  display: none;
+  overflow-y: auto;
+  padding: 20px;
+  align-items: flex-start;
+  justify-content: center;
+}
+.modal.active { display: flex; animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.modal-box {
+  background: var(--bg);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 28px;
+  max-width: 1100px;
+  width: 100%;
+  margin: 20px auto;
+  overflow: hidden;
+  animation: slideUp 0.4s var(--ease);
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.modal-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+}
+.modal-img {
+  height: 100%;
+  min-height: 480px;
+  object-fit: cover;
+  width: 100%;
+}
+.modal-content {
+  padding: 28px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+.modal-close {
+  position: absolute;
+  top: 16px; right: 16px;
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  z-index: 5;
+  transition: 0.2s;
+}
+.modal-close:hover { background: rgba(255,255,255,0.2); }
+
+/* ===== FAQ ===== */
+.faq-item {
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 18px 0;
+  cursor: pointer;
+}
+.faq-q {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 15px;
+  gap: 16px;
+}
+.faq-a {
+  display: none;
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.65;
+  max-width: 70ch;
+}
+.faq-item.open .faq-a { display: block; }
+.faq-item.open .faq-q span { transform: rotate(45deg); }
+
+/* ===== CONTACT FORM ===== */
+.form-grid { display: grid; gap: 16px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+label { display: block; }
+label span {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.55;
+  margin-bottom: 7px;
+}
+input, textarea, select {
+  width: 100%;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 100px;
+  padding: 13px 18px;
+  color: var(--cream);
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+textarea { border-radius: 18px; resize: vertical; min-height: 110px; }
+input:focus, textarea:focus, select:focus {
+  border-color: rgba(245,241,232,0.35);
+}
+input::placeholder, textarea::placeholder { color: rgba(255,255,255,0.28); }
+
+/* ===== FOOTER ===== */
+footer {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 56px 4% 28px;
+  margin-top: 40px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr 1.3fr;
+  gap: 28px;
+  margin-bottom: 40px;
+}
+.footer-col h4 {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.5;
+  margin-bottom: 14px;
+}
+.footer-col a, .footer-col p {
+  display: block;
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 8px;
+  transition: opacity 0.2s;
+  cursor: pointer;
+}
+.footer-col a:hover { opacity: 1; }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.07);
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  opacity: 0.4;
+}
+
+/* ===== REVEAL ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s var(--ease), transform 0.8s var(--ease);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== LINE ===== */
+.line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(245,241,232,0.12), transparent);
+  margin: 0 4%;
+}
+
+/* ===== RESPONSIVE: TABLET (≤1024px) ===== */
+@media (max-width: 1024px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 28px 5% 32px;
+  }
+  .hero-visual {
+    height: 420px;
+    order: -1;
+  }
+  .hero h1 {
+    font-size: clamp(34px, 6vw, 52px);
+  }
+  .section {
+    padding: 48px 5%;
+  }
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 24px;
+  }
+  .footer-grid > :nth-child(4),
+  .footer-grid > :nth-child(5) {
+    grid-column: span 1;
+  }
+  .nav-links a {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+  .pricing-box {
+    max-width: 100%;
+  }
+}
+
+/* ===== RESPONSIVE: TABLET PORTRAIT / SMALL LAPTOP (≤900px) ===== */
+@media (max-width: 900px) {
+  .nav-links {
+    display: none;
+  }
+  .menu-toggle {
+    display: grid;
+  }
+  .nav-links.open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: rgba(12,12,12,0.98);
+    backdrop-filter: blur(20px);
+    padding: 12px 5% 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    gap: 4px;
+    z-index: 99;
+    animation: pageIn 0.3s var(--ease);
+  }
+  .nav-links.open a {
+    padding: 14px 16px;
+    font-size: 14px;
+    border-radius: 12px;
+    opacity: 0.85;
+  }
+  .nav-links.open a.active,
+  .nav-links.open a:hover {
+    background: rgba(255,255,255,0.08);
+    opacity: 1;
+  }
+  .nav {
+    flex-wrap: wrap;
+    padding: 10px 4%;
+  }
+  .nav-cta {
+    order: 2;
+  }
+  .menu-toggle {
+    order: 3;
+  }
+  .grid-2 {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .modal-grid {
+    grid-template-columns: 1fr;
+  }
+  .modal-img {
+    min-height: 260px;
+    height: 260px;
+  }
+  .modal-content {
+    max-height: none;
+    padding: 22px;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .hero-stats {
+    max-width: 100%;
+  }
+  .section-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .section-head p {
+    max-width: 100%;
+  }
+}
+
+/* ===== RESPONSIVE: MOBILE (≤640px) ===== */
+@media (max-width: 640px) {
+  .topbar {
+    font-size: 10px;
+    padding: 7px 4%;
+    gap: 4px;
+    justify-content: center;
+    text-align: center;
+  }
+  .topbar > div:last-child {
+    display: none;
+  }
+  .logo-mark {
+    width: 36px;
+    height: 36px;
+    font-size: 11px;
+  }
+  .logo-text strong {
+    font-size: 12px;
+  }
+  .logo-text span {
+    font-size: 10px;
+  }
+  .nav-cta .btn {
+    padding: 9px 12px;
+    font-size: 11px;
+  }
+  .nav-cta .btn-ghost {
+    display: none;
+  }
+  .hero {
+    padding: 20px 4% 28px;
+  }
+  .hero-visual {
+    height: 300px;
+    border-radius: 22px;
+  }
+  .hero h1 {
+    font-size: clamp(30px, 9vw, 40px);
+    margin: 16px 0 12px;
+  }
+  .hero-desc {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+  .hero-stats {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .stat {
+    padding: 12px 10px;
+  }
+  .stat strong {
+    font-size: 18px;
+  }
+  .stat span {
+    font-size: 9px;
+  }
+  .hero-price-float {
+    top: 12px;
+    left: 12px;
+    padding: 8px 14px;
+    font-size: 10px;
+  }
+  .hero-visual-card {
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+  }
+  .section {
+    padding: 40px 4%;
+  }
+  .section-head h2 {
+    font-size: clamp(26px, 7vw, 34px);
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .card img {
+    height: 200px;
+  }
+  .card-body {
+    padding: 14px;
+  }
+  .service-card {
+    padding: 20px;
+  }
+  .service-card h3 {
+    font-size: 20px;
+  }
+  .pricing-inner {
+    padding: 24px 20px;
+  }
+  .pricing-inner .price {
+    font-size: 42px;
+  }
+  .btn {
+    padding: 12px 18px;
+    font-size: 13px;
+    min-height: 44px;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  footer {
+    padding: 40px 4% 24px;
+  }
+  .modal {
+    padding: 10px;
+  }
+  .modal-box {
+    border-radius: 20px;
+    margin: 10px auto;
+  }
+  .modal-img {
+    min-height: 220px;
+    height: 220px;
+  }
+  .modal-content {
+    padding: 18px;
+  }
+  .modal-content h1 {
+    font-size: 22px !important;
+  }
+  .modal-close {
+    top: 10px;
+    right: 10px;
+    width: 36px;
+    height: 36px;
+  }
+  .badge {
+    font-size: 10px;
+    padding: 5px 12px;
+  }
+  .pill {
+    font-size: 9px;
+  }
+}
+
+/* ===== RESPONSIVE: SMALL MOBILE (≤380px) ===== */
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+  .nav-cta .btn {
+    padding: 8px 10px;
+    font-size: 10px;
+  }
+  .hero-stats {
+    gap: 6px;
+  }
+  .stat strong {
+    font-size: 16px;
+  }
+  .btn {
+    padding: 11px 14px;
+    font-size: 12px;
+  }
+}
+
+/* Touch-friendly: larger hit areas on touch devices */
+@media (hover: none) and (pointer: coarse) {
+  .card:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  .card:active {
+    transform: scale(0.98);
+  }
+  .btn:active {
+    transform: scale(0.97);
+  }
+  .float-lift:hover {
+    transform: none;
+  }
+  .nav-links a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+  .tilt {
+    transform: none !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div>📍 CHENNAI, TAMIL NADU · PAN INDIA SERVICE · 500+ PROJECTS</div>
+  <div>
+    <a href="tel:+919042396657">📞 90423 96657</a> &nbsp;|&nbsp;
+    <a href="tel:+918925904662">89259 04662</a> &nbsp;|&nbsp;
+    <a href="mailto:rajinteriorsandexteriors2@gmail.com">✉️ rajinteriorsandexteriors2@gmail.com</a>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="logo" onclick="goPage('home')">
+    <div class="logo-mark">RAJ</div>
+    <div class="logo-text">
+      <strong>Raj Interiors & Exteriors</strong>
+      <span>Chennai · All India</span>
+    </div>
+  </div>
+  <div class="nav-links" id="navLinks">
+    <a data-p="home" class="active" onclick="goPage('home')">Home Tours</a>
+    <a data-p="elevation" onclick="goPage('elevation')">3D Elevation</a>
+    <a data-p="services" onclick="goPage('services')">Services</a>
+    <a data-p="ideas" onclick="goPage('ideas')">Ideas</a>
+    <a data-p="offers" onclick="goPage('offers')">Offers</a>
+    <a data-p="contact" onclick="goPage('contact')">Contact</a>
+  </div>
+  <div class="nav-cta">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode" title="Toggle theme">
+      <span class="icon-moon">🌙</span>
+      <span class="icon-sun">☀️</span>
+    </button>
+    <button class="btn btn-ghost" onclick="window.location.href='tel:+919042396657'">Call Now</button>
+    <button class="btn btn-gold" onclick="window.open('https://wa.me/919042396657?text=Hi%20Raj%20Interiors%2C%20I%20want%20quote%20for%20%E2%82%B91500%203D%20Elevation','_blank')">Get Quote ₹1500</button>
+  </div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+    <span></span><span></span>
+  </button>
+</nav>
+
+<!-- ==================== HOME ==================== -->
+<div id="page-home" class="page active">
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="reveal">
+      <div class="badge"><span class="badge-dot"></span> Available for All India · Chennai Studio</div>
+      <h1>Visualize Your<br><span class="italic">Dream Home</span><br>Before Construction</h1>
+      <p class="hero-desc">Realistic 3D elevation designs crafted in Chennai. Modern, contemporary & custom plan-based visuals that help you approve finishes, lighting and massing before the first brick.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;">
+        <button class="btn btn-primary" onclick="window.open('https://wa.me/919042396657?text=Hi%20Raj%20Interiors%2C%20I%20need%203D%20Elevation%20Design','_blank')">Start at ₹1500 — WhatsApp</button>
+        <button class="btn btn-ghost" onclick="window.location.href='tel:+919042396657'">Call 90423 96657</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat glass"><strong>500+</strong><span>Elevations</span></div>
+        <div class="stat glass"><strong>4.9/5</strong><span>Rating</span></div>
+        <div class="stat glass"><strong>24-48h</strong><span>Turnaround</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal" style="transition-delay:0.15s">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&q=80" alt="Luxury modern villa 3D elevation">
+      <div class="hero-price-float">Starting at ₹1500</div>
+      <div class="hero-visual-card">
+        <div class="glass-strong" style="flex:1;border-radius:18px;padding:14px;display:flex;align-items:center;gap:12px;">
+          <div class="logo-mark" style="width:40px;height:40px;font-size:12px;">RAJ</div>
+          <div>
+            <div style="font-size:13px;font-weight:600;">Raj Interiors · Chennai</div>
+            <div style="font-size:11px;opacity:0.6;">Pan India · 90423 96657</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="line"></div>
+
+  <!-- Featured Homes -->
+  <section class="section">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-label">Home Tours · Featured</div>
+        <h2>Explore real elevation<br><span class="italic">concepts clients love</span></h2>
+      </div>
+      <p>Click any home to see full details, key features, pricing and WhatsApp enquiry — just like a live product page.</p>
+    </div>
+    <div class="grid" id="homeGrid"></div>
+    <div style="text-align:center;margin-top:36px;">
+      <button class="btn btn-ghost" onclick="goPage('elevation')">View All Elevations →</button>
+    </div>
+  </section>
+
+  <!-- Why Raj -->
+  <section class="section" style="padding-top:20px;">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-label">Why Clients Choose Us</div>
+        <h2>Built for Tamil Nadu<br><span class="italic">climate & real construction</span></h2>
+      </div>
+    </div>
+    <div class="grid-3" style="gap:18px;">
+      <div class="glass service-card float-lift reveal">
+        <div class="service-icon">①</div>
+        <h3>Contractor-ready clarity</h3>
+        <p>We show actual tile sizes, stone joints, louvers, lighting positions — drawings builders can execute.</p>
+      </div>
+      <div class="glass service-card float-lift reveal" style="transition-delay:0.1s">
+        <div class="service-icon">②</div>
+        <h3>Climate-tuned design</h3>
+        <p>Sun path, rain wash, balcony depth and material choices tuned for Chennai heat and humidity.</p>
+      </div>
+      <div class="glass service-card float-lift reveal" style="transition-delay:0.2s">
+        <div class="service-icon">③</div>
+        <h3>Fast WhatsApp revisions</h3>
+        <p>2 rounds included. Iterate quickly on mobile — no long email chains.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== 3D ELEVATION ==================== -->
+<div id="page-elevation" class="page">
+  <section class="section">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-label">3D Elevation Portfolio</div>
+        <h2>Every style. Every plot size.<br><span class="italic">Ready for your plan.</span></h2>
+      </div>
+      <p>Tap any card to open full details — plot size, BHK, facing, key points, day/night package and direct WhatsApp order.</p>
+    </div>
+    <div class="grid" id="elevGrid"></div>
+  </section>
+
+  <!-- Pricing strip -->
+  <section class="section" style="padding-top:10px;">
+    <div class="grid-2 reveal" style="align-items:center;gap:40px;">
+      <div>
+        <div class="section-label">Simple Pricing · No Hidden Fees</div>
+        <h2 class="serif" style="font-size:clamp(32px,4vw,52px);line-height:1;margin:12px 0 16px;">Start visualizing<br>for <em>₹1500</em> only</h2>
+        <p style="color:var(--muted);max-width:40ch;margin-bottom:24px;">One clear package. Fast delivery. Buildable detail. All-India support via WhatsApp & call.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <button class="btn btn-primary" onclick="window.open('https://wa.me/919042396657?text=I%20want%20the%20Rs%201500%20elevation%20package','_blank')">Get Started on WhatsApp</button>
+          <button class="btn btn-ghost" onclick="window.location.href='tel:+918925904662'">Call Studio</button>
+        </div>
+      </div>
+      <div class="pricing-box">
+        <div class="pricing-inner">
+          <div style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;opacity:0.55;">Most Popular · 3D Elevation</div>
+          <div class="price">₹1500</div>
+          <div style="font-size:13px;opacity:0.6;margin-bottom:20px;">per elevation view</div>
+          <ul class="pricing-list">
+            <li><span>✓</span> Modern & contemporary style options</li>
+            <li><span>✓</span> Realistic exterior — day + dusk light</li>
+            <li><span>✓</span> Custom design based on your floor plan</li>
+            <li><span>✓</span> Gate, compound wall, lighting included</li>
+            <li><span>✓</span> 2 revisions · 24–48h delivery</li>
+            <li><span>✓</span> WhatsApp + call support — Pan India</li>
+          </ul>
+          <div style="margin-top:22px;background:#0F0F0F;color:#F5F1E8;border-radius:14px;padding:14px;font-size:12px;">
+            <div style="opacity:0.5;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;">Contact</div>
+            rajinteriorsandexteriors2@gmail.com · Chennai
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== SERVICES ==================== -->
+<div id="page-services" class="page">
+  <section class="section">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-label">Full Design Services</div>
+        <h2>From 2D plan to<br><span class="italic">walkthrough video</span></h2>
+      </div>
+      <p>Every service opens a detailed page with inclusions and one-tap WhatsApp order. Transparent pricing.</p>
+    </div>
+    <div class="grid" id="serviceGrid"></div>
+  </section>
+</div>
+
+<!-- ==================== IDEAS ==================== -->
+<div id="page-ideas" class="page">
+  <section class="section">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-label">Design Ideas & Guides</div>
+        <h2>Practical knowledge<br><span class="italic">from real Chennai projects</span></h2>
+      </div>
+      <p>Articles you can actually use — materials, Vastu, budget luxury and climate tips.</p>
+    </div>
+    <div class="grid" id="ideasGrid"></div>
+  </section>
+</div>
+
+<!-- ==================== OFFERS ==================== -->
+<div id="page-offers" class="page">
+  <section class="section">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-label">Current Offers</div>
+        <h2>6+1 Bundle &<br><span class="italic">starter packages</span></h2>
+      </div>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+      <div class="glass service-card float-lift reveal" style="padding:32px;">
+        <div class="pill gold">Best Value</div>
+        <h3 style="font-size:28px;margin:12px 0;">6+1 Free Bundle</h3>
+        <p style="color:var(--muted);margin-bottom:20px;">Choose any 6 services from our menu and get the 7th completely free. Perfect for complete home design packages.</p>
+        <ul class="service-points" style="margin-bottom:24px;">
+          <li>Valid on all listed services</li>
+          <li>Mix elevation + drawings + estimation</li>
+          <li>Priority 48h delivery on bundle</li>
+          <li>Single WhatsApp conversation</li>
+        </ul>
+        <button class="btn btn-gold" onclick="window.open('https://wa.me/919042396657?text=I%20want%20the%206%2B1%20Free%20Bundle%20offer','_blank')">Claim 6+1 Offer</button>
+      </div>
+      <div class="glass service-card float-lift reveal" style="padding:32px;transition-delay:0.1s">
+        <div class="pill">Starter</div>
+        <h3 style="font-size:28px;margin:12px 0;">₹1500 Elevation Only</h3>
+        <p style="color:var(--muted);margin-bottom:20px;">Single elevation view — day lighting, material cues, gate & compound. Ideal first step before full package.</p>
+        <ul class="service-points" style="margin-bottom:24px;">
+          <li>Day view + basic material board</li>
+          <li>2 free revisions</li>
+          <li>24–48 hour delivery</li>
+          <li>Upgrade to full package later</li>
+        </ul>
+        <button class="btn btn-primary" onclick="window.open('https://wa.me/919042396657?text=I%20want%20Rs%201500%20elevation%20only','_blank')">Order ₹1500 Package</button>
+      </div>
+    </div>
+
+    <div style="margin-top:48px;" class="reveal">
+      <div class="section-label">FAQ</div>
+      <h2 class="serif" style="font-size:32px;margin:8px 0 24px;">Quick answers</h2>
+      <div id="faq"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== CONTACT ==================== -->
+<div id="page-contact" class="page">
+  <section class="section">
+    <div class="grid-2 reveal" style="gap:40px;align-items:start;">
+      <div>
+        <div class="section-label">Contact · Chennai Studio</div>
+        <h2 class="serif" style="font-size:clamp(32px,4vw,48px);line-height:1;margin:12px 0 28px;">Let’s build your<br>elevation together</h2>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <a href="tel:+919042396657" class="glass float-lift" style="border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--cream);color:var(--bg);display:grid;place-items:center;font-size:18px;">📞</div>
+            <div>
+              <div style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.55;">Call / WhatsApp</div>
+              <div style="font-weight:600;">90423 96657 · 89259 04662</div>
+            </div>
+          </a>
+          <a href="mailto:rajinteriorsandexteriors2@gmail.com" class="glass float-lift" style="border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--cream);color:var(--bg);display:grid;place-items:center;font-size:18px;">✉️</div>
+            <div>
+              <div style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.55;">Email</div>
+              <div style="font-weight:600;font-size:14px;">rajinteriorsandexteriors2@gmail.com</div>
+            </div>
+          </a>
+          <div class="glass float-lift" style="border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--cream);color:var(--bg);display:grid;place-items:center;font-size:18px;">📍</div>
+            <div>
+              <div style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.55;">Location · Service</div>
+              <div style="font-weight:600;">Chennai — All Over India 🌍</div>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;">
+          <button class="btn btn-primary" onclick="window.open('https://wa.me/919042396657','_blank')">WhatsApp Us</button>
+          <button class="btn btn-ghost" onclick="window.location.href='mailto:rajinteriorsandexteriors2@gmail.com'">Email Plans</button>
+        </div>
+      </div>
+
+      <div class="glass-strong" style="border-radius:24px;padding:28px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;">
+          <h3 class="serif" style="font-size:24px;">Quick brief</h3>
+          <span class="pill">No spam · 2 min</span>
+        </div>
+        <div class="form-grid">
+          <div class="form-row">
+            <label><span>Your Name</span><input type="text" id="cname" placeholder="Arun Kumar"></label>
+            <label><span>Phone</span><input type="tel" id="cphone" placeholder="90423 96657"></label>
+          </div>
+          <label><span>Service Interest</span>
+            <select id="cservice">
+              <option>3D Elevation – ₹1500</option>
+              <option>2D Floor Plan – ₹799</option>
+              <option>3D Floor Plan – ₹999</option>
+              <option>Walkthrough Video – ₹2500</option>
+              <option>Structural Drawing – ₹1200</option>
+              <option>Estimation & BOQ – ₹999</option>
+              <option>6+1 Bundle</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label><span>Plot Size & Requirement</span>
+            <textarea id="cmsg" placeholder="Eg: 30x40, G+1, modern box with wooden louvers, north facing..."></textarea>
+          </label>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <span class="pill" style="cursor:pointer;" onclick="document.getElementById('cmsg').value+='30x40 '">30x40</span>
+            <span class="pill" style="cursor:pointer;" onclick="document.getElementById('cmsg').value+='30x50 '">30x50</span>
+            <span class="pill" style="cursor:pointer;" onclick="document.getElementById('cmsg').value+='40x60 '">40x60</span>
+            <span class="pill" style="cursor:pointer;" onclick="document.getElementById('cmsg').value+='G+1 '">G+1</span>
+            <span class="pill" style="cursor:pointer;" onclick="document.getElementById('cmsg').value+='Duplex '">Duplex</span>
+            <span class="pill" style="cursor:pointer;" onclick="document.getElementById('cmsg').value+='Villa '">Villa</span>
+          </div>
+          <button class="btn btn-primary" style="width:100%;margin-top:8px;" onclick="sendWA()">Send Brief on WhatsApp</button>
+          <p style="font-size:11px;opacity:0.45;text-align:center;">By sending, you share your plan only with RAJ Chennai. Reply usually under 2 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-box" id="modalBox" style="position:relative;"></div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+        <div class="logo-mark">RAJ</div>
+        <div>
+          <div style="font-weight:700;letter-spacing:0.1em;text-transform:uppercase;font-size:13px;">Raj Interiors & Exteriors</div>
+          <div style="font-size:11px;opacity:0.5;">Chennai Studio</div>
+        </div>
+      </div>
+      <p style="font-size:13px;opacity:0.6;line-height:1.6;max-width:32ch;">Designing spaces, building dreams. Chennai’s trusted 3D elevation studio. 500+ projects. Starting at ₹1500. Pan India online service.</p>
+      <div style="display:flex;gap:8px;margin-top:16px;">
+        <button class="btn btn-ghost" style="padding:8px 14px;font-size:12px;" onclick="window.location.href='tel:+919042396657'">📞 90423 96657</button>
+        <button class="btn" style="padding:8px 14px;font-size:12px;background:#25D366;color:#fff;" onclick="window.open('https://wa.me/919042396657','_blank')">WhatsApp</button>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Home Tours</h4>
+      <a onclick="goPage('home')">Modern Villa</a>
+      <a onclick="goPage('home')">Contemporary</a>
+      <a onclick="goPage('home')">Duplex Villa</a>
+      <a onclick="goPage('home')">Budget Home</a>
+      <a onclick="goPage('home')">Farmhouse</a>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a onclick="goPage('services')">2D Floor Plan – ₹799</a>
+      <a onclick="goPage('elevation')">3D Elevation – ₹1500</a>
+      <a onclick="goPage('services')">Walkthrough – ₹2500</a>
+      <a onclick="goPage('services')">Structural – ₹1200</a>
+      <a onclick="goPage('services')">Estimation – ₹999</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a onclick="goPage('ideas')">Design Ideas</a>
+      <a onclick="goPage('offers')">Offers – 6+1</a>
+      <a onclick="goPage('contact')">Contact Us</a>
+      <a>About</a>
+      <a>Privacy</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact – Working</h4>
+      <a href="tel:+919042396657" style="background:rgba(255,255,255,0.06);border-radius:12px;padding:10px;margin-bottom:8px;">📞 90423 96657<br><small style="opacity:0.5;">Click to Call</small></a>
+      <a href="tel:+918925904662" style="background:rgba(255,255,255,0.06);border-radius:12px;padding:10px;margin-bottom:8px;">📞 89259 04662<br><small style="opacity:0.5;">Click to Call</small></a>
+      <a href="mailto:rajinteriorsandexteriors2@gmail.com" style="background:rgba(255,255,255,0.06);border-radius:12px;padding:10px;">✉️ Email Us<br><small style="opacity:0.5;">Click to Email</small></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 Raj Interiors and Exteriors – Chennai. All Rights Reserved. 500+ Homes Designed. Starting at ₹1500.</div>
+    <div style="display:flex;gap:16px;">
+      <span style="cursor:pointer;" onclick="goPage('home')">Home Tours</span>
+      <span style="cursor:pointer;" onclick="goPage('contact')">Contact</span>
+      <span>Designed for real clients</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ========== DATA ========== */
+const EXT = [
+  "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80",
+  "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80",
+  "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
+  "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80",
+  "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&q=80",
+  "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80",
+  "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80",
+  "https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=800&q=80"
+];
+
+const houses = [
+  {id:1, title:"Luxury Duplex With Rooftop Garden – 40x60 East Facing", style:"Luxury Duplex", size:"40x60 – 2400 Sqft", bhk:"4BHK Duplex", facing:"East", price:1500, full:25000, key:["Rooftop Terrace Garden","Double Height Living","Italian Marble","Smart Wiring","Pool Provision","Landscape"], img:EXT[0], desc:"Duplex with rooftop garden. Ample natural light, reduces temperature. Perfect for OMR, ECR and suburban Chennai plots."},
+  {id:2, title:"Contemporary White Villa – 30x40 North Facing", style:"Modern Villa", size:"30x40 – 1200 Sqft", bhk:"3BHK", facing:"North", price:1500, full:18500, key:["Stone Cladding","Wooden Pergola","LED Lights","Vastu Plan","Marble Floor","Smart Home Ready"], img:EXT[1], desc:"Premium contemporary villa tuned for Chennai climate. Marble + wood combination with clean massing."},
+  {id:3, title:"Minimal Brown Box House – 25x50 Budget Home", style:"Budget Home", size:"25x50 – 1250 Sqft", bhk:"2BHK", facing:"West", price:1500, full:12000, key:["Low Maintenance","Budget Materials","Lawn Area","Natural Ventilation","Parking","Compound Wall"], img:EXT[2], desc:"First-home buyers favourite — clean lines, economical materials, still looks premium in elevation."},
+  {id:4, title:"Wooden Z-House – Stair Highlight Design", style:"Contemporary", size:"30x50 – 1500 Sqft", bhk:"3BHK", facing:"North-East", price:1500, full:19500, key:["Z-Staircase","Wooden Louvers","Granite Cladding","Security Gate","LED Strips","Glass Railing"], img:EXT[3], desc:"Z-staircase becomes the hero design element. One of the most requested styles 2024–26."},
+  {id:5, title:"Compact Urban Villa – 20x40 Smart", style:"Smart Home", size:"20x40 – 800 Sqft", bhk:"2BHK", facing:"South", price:1500, full:10500, key:["Optimized Space","Parking + Garden","Jaali Work","Affordable","Natural Light","Cross Ventilation"], img:EXT[4], desc:"Smart layout for small city plots — every inch utilised without looking cramped."},
+  {id:6, title:"Premium Farmhouse With Double Garage", style:"Farmhouse", size:"50x80 – 4000 Sqft", bhk:"5BHK Villa", facing:"East", price:1500, full:35000, key:["Double Garage","Pool Provision","Outdoor Seating","Vastu & Landscape","Servant Quarter","Home Theatre"], img:EXT[5], desc:"Farmhouse luxury with double garage and lush landscape. Ideal for larger plots outside city limits."},
+  {id:7, title:"Tricolor Special Villa – 30x60", style:"Modern Indian", size:"30x60 – 1800 Sqft", bhk:"3BHK", facing:"North", price:1500, full:22000, key:["Tricolor Theme","Flag Area","Modern + Traditional","6+1 Offer Compatible","Pooja Room","Courtyard"], img:EXT[6], desc:"Indian contemporary elevation — part of our popular 6+1 service offer."},
+  {id:8, title:"Ground Floor Independent – 25x40", style:"Independent", size:"25x40 – 1000 Sqft", bhk:"2BHK", facing:"West", price:1500, full:9800, key:["Single Floor","Low Cost","Compound Wall","Quick Delivery","Vastu","Low Maintenance"], img:EXT[7], desc:"Independent ground-floor home for budget-conscious families who want their own compound."},
+  {id:9, title:"Modern Duplex With Balcony Garden – 35x50", style:"Modern Villa", size:"35x50 – 1750 Sqft", bhk:"3BHK Duplex", facing:"North", price:1500, full:21000, key:["Balcony Garden","Double Height","Wooden Ceiling","Glass Facade","LED Landscape"], img:EXT[0], desc:"Balcony garden + glass facade combination that photographs beautifully and stays cool."},
+  {id:10, title:"Luxury Black & Wood Villa – 40x60", style:"Luxury Villa", size:"40x60 – 2400 Sqft", bhk:"4BHK", facing:"East", price:1500, full:28000, key:["Black & Wood Contrast","Italian Kitchen","Home Automation","Private Lawn","Pool Option"], img:EXT[1], desc:"Black and wood luxury language — bold, modern and highly requested by NRI clients."}
+];
+
+const services = [
+  ["2D Floor Plan","Vastu-compliant planning with furniture layout. Clear dimensions for site execution.","₹799","24 hrs"],
+  ["3D Floor Plan","Realistic 3D interior volumes with textures and furniture. Great for client approvals.","₹999","24 hrs"],
+  ["3D Elevation Design","Day & night realistic exterior. Our bestseller. Custom to your plan.","₹1500","24–48 hrs"],
+  ["Walkthrough Video","Interior & exterior animation. Perfect for marketing and family decisions.","₹2500","48 hrs"],
+  ["Structural Drawing","RCC & steel detailing for execution. Coordinates with elevation.","₹1200","3–5 days"],
+  ["Electrical Drawing","Complete electrical layout with switchboard positions and load notes.","₹800","2–3 days"],
+  ["Estimation & BOQ","Material quantities and approximate cost. Helps budgeting before tender.","₹999","48 hrs"],
+  ["Online Approval Plan","Panchayat / Municipality friendly drawings for submission.","₹1500","3–5 days"]
+];
+
+const ideas = [
+  ["Best Stone Cladding for Chennai Climate","Granite vs laterite — cost around ₹120/sqft, lasts 20+ years in coastal humidity. We specify proven combinations in every elevation package."],
+  ["North Facing Plot Vastu Elevation","Entrance north-east, master south-west. Our elevations stay 100% Vastu compliant when you share facing. Practical tips for 30×40 north plots."],
+  ["How to Get Luxury Look Under ₹15 Lakhs","Wooden louvers + white marble + grey granite can save ~22% vs full Italian. Our estimation service at ₹999 maps exact quantities."],
+  ["Rain & Sun Protection Detailing","Chennai monsoon + heat need deeper projections and correct slope. We bake these into every render so the built result matches the image."],
+  ["Compound Wall & Gate Design","Often forgotten until late. Our ₹1500 package includes gate and compound design so the elevation feels complete from the road."]
+];
+
+const faqs = [
+  ["What is included in ₹1500?","Day view, night/dusk view, material cues, gate & compound suggestion, 2 revisions, 24–48h delivery, custom based on your floor plan."],
+  ["Delivery time?","Most single elevations: 24–48 hours after we receive clear plan and references. Full packages may take 3–5 days."],
+  ["Pan India service?","Yes. We work with clients in Chennai, Coimbatore, Bangalore, Hyderabad, Mumbai, Delhi and smaller towns via WhatsApp."],
+  ["What is the 6+1 offer?","Choose any 6 services from our list and get the 7th free. Ideal for complete home packages."],
+  ["Revision policy?","2 free revision rounds. Extra rounds at ₹200 each. We keep communication on WhatsApp for speed."]
+];
+
+/* ========== RENDER ========== */
+function renderHouses() {
+  const g = document.getElementById('homeGrid');
+  const eg = document.getElementById('elevGrid');
+  g.innerHTML = '';
+  eg.innerHTML = '';
+  houses.forEach(h => {
+    const card = document.createElement('div');
+    card.className = 'card tilt';
+    card.innerHTML = `
+      <img src="${h.img}" alt="${h.title}" loading="lazy">
+      <div class="card-body">
+        <span class="pill">${h.style}</span>
+        <h3 style="font-size:15px;line-height:1.25;margin:6px 0 4px;font-weight:600;">${h.title}</h3>
+        <p style="font-size:12px;opacity:0.55;">${h.size} · ${h.bhk} · ${h.facing}</p>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px;">
+          <div><b style="font-size:16px;">₹${h.price}</b> <small style="opacity:0.5;">/ ₹${h.full} Full</small></div>
+          <button class="btn btn-ghost" style="padding:7px 14px;font-size:12px;">View →</button>
+        </div>
+      </div>`;
+    card.onclick = () => openHouse(h.id);
+    g.appendChild(card);
+    const clone = card.cloneNode(true);
+    clone.onclick = () => openHouse(h.id);
+    eg.appendChild(clone);
+  });
+}
+
+function openHouse(id) {
+  const h = houses.find(x => x.id === id);
+  const box = document.getElementById('modalBox');
+  box.innerHTML = `
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-grid">
+      <div>
+        <img class="modal-img" src="${h.img}" alt="${h.title}">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;background:#0A0A0A;">
+          <img src="${h.img}" style="height:140px;object-fit:cover;border-radius:12px;" alt="">
+          <img src="${EXT[2]}" style="height:140px;object-fit:cover;border-radius:12px;" alt="">
+        </div>
+      </div>
+      <div class="modal-content">
+        <span class="pill gold">${h.style}</span>
+        <h1 class="serif" style="font-size:28px;line-height:1.1;margin:10px 0 8px;">${h.title}</h1>
+        <p style="opacity:0.6;font-size:14px;line-height:1.6;margin-bottom:18px;">${h.desc}</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px;">
+          <div class="glass" style="border-radius:14px;padding:12px;"><small style="opacity:0.5;font-size:10px;letter-spacing:0.1em;">PLOT SIZE</small><br><b>${h.size}</b></div>
+          <div class="glass" style="border-radius:14px;padding:12px;"><small style="opacity:0.5;font-size:10px;letter-spacing:0.1em;">BHK</small><br><b>${h.bhk}</b></div>
+          <div class="glass" style="border-radius:14px;padding:12px;"><small style="opacity:0.5;font-size:10px;letter-spacing:0.1em;">FACING</small><br><b>${h.facing}</b></div>
+          <div class="glass" style="border-radius:14px;padding:12px;"><small style="opacity:0.5;font-size:10px;letter-spacing:0.1em;">PRICE</small><br><b>₹${h.price} / ₹${h.full}</b></div>
+        </div>
+        <div class="glass" style="border-radius:16px;padding:16px;margin-bottom:16px;">
+          <b style="font-size:13px;">KEY POINTS — ఇందులో ఉండే అంశాలు</b>
+          <ul style="margin-top:10px;">${h.key.map(k => `<li style="margin:7px 0;font-size:13.5px;display:flex;gap:8px;"><span style="color:#34D399;">✓</span> ${k}</li>`).join('')}</ul>
+        </div>
+        <div style="background:#F5F1E8;color:#0F0F0F;border-radius:16px;padding:18px;">
+          <b>What's included in ₹${h.price}?</b>
+          <ul style="font-size:13px;opacity:0.85;margin-top:8px;line-height:1.9;">
+            <li>✓ Day + Night / Dusk view + material cues</li>
+            <li>✓ 2 free revisions + 24–48 hrs delivery</li>
+            <li>✓ Vastu options + custom based on your plan</li>
+            <li>✓ Gate & compound wall suggestion</li>
+          </ul>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;">
+            <button class="btn" style="background:#0F0F0F;color:#F5F1E8;justify-content:center;" onclick="window.location.href='tel:+919042396657'">Call Now</button>
+            <button class="btn btn-gold" style="justify-content:center;" onclick="window.open('https://wa.me/919042396657?text=${encodeURIComponent('I want ' + h.title)}','_blank')">WhatsApp Order</button>
+          </div>
+        </div>
+      </div>
+    </div>`;
+  document.getElementById('modal').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('modal').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+function renderServices() {
+  const sg = document.getElementById('serviceGrid');
+  sg.innerHTML = '';
+  services.forEach((s, i) => {
+    const d = document.createElement('div');
+    d.className = 'card tilt';
+    d.innerHTML = `
+      <div style="padding:22px;">
+        <span class="pill gold">${s[2]}</span>
+        <h3 style="font-family:Instrument Serif,serif;font-size:22px;margin:10px 0 8px;">${s[0]}</h3>
+        <p style="opacity:0.6;font-size:13.5px;line-height:1.55;margin-bottom:12px;">${s[1]}</p>
+        <div style="font-size:12px;opacity:0.5;margin-bottom:14px;">⏱ ${s[3]}</div>
+        <button class="btn btn-ghost" style="font-size:12px;padding:8px 16px;">Open Service →</button>
+      </div>`;
+    d.onclick = () => openService(s);
+    sg.appendChild(d);
+  });
+}
+
+function openService(s) {
+  const box = document.getElementById('modalBox');
+  box.innerHTML = `
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div style="padding:36px;max-width:640px;margin:0 auto;">
+      <span class="pill gold">${s[2]}</span>
+      <h1 class="serif" style="font-size:36px;margin:12px 0 10px;">${s[0]}</h1>
+      <p style="opacity:0.65;line-height:1.65;margin-bottom:24px;">${s[1]} This is a complete service detail page — inclusions, timeline and direct order.</p>
+      <div class="glass" style="border-radius:16px;padding:18px;margin-bottom:20px;">
+        <b>Included</b>
+        <ul style="margin-top:10px;font-size:14px;line-height:2;">
+          <li>✓ HD quality deliverables</li>
+          <li>✓ 2 free revision rounds</li>
+          <li>✓ ${s[3]} typical delivery</li>
+          <li>✓ WhatsApp support throughout</li>
+          <li>✓ Source files on request</li>
+        </ul>
+      </div>
+      <button class="btn btn-gold" style="width:100%;" onclick="window.open('https://wa.me/919042396657?text=${encodeURIComponent('I want ' + s[0])}','_blank')">Order on WhatsApp — Working</button>
+    </div>`;
+  document.getElementById('modal').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function renderIdeas() {
+  const ig = document.getElementById('ideasGrid');
+  ig.innerHTML = '';
+  ideas.forEach((it, i) => {
+    const d = document.createElement('div');
+    d.className = 'card tilt';
+    d.innerHTML = `
+      <img src="${EXT[i % EXT.length]}" style="height:180px;" alt="" loading="lazy">
+      <div class="card-body">
+        <span class="pill">DESIGN IDEA</span>
+        <h3 style="font-size:17px;margin:8px 0;line-height:1.3;">${it[0]}</h3>
+        <p style="opacity:0.6;font-size:13px;line-height:1.55;">${it[1].slice(0,110)}...</p>
+        <button class="btn btn-ghost" style="margin-top:12px;font-size:11px;padding:7px 14px;">Read Full →</button>
+      </div>`;
+    d.onclick = () => openIdea(it);
+    ig.appendChild(d);
+  });
+}
+
+function openIdea(it) {
+  const box = document.getElementById('modalBox');
+  box.innerHTML = `
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div style="padding:32px;">
+      <span class="pill">IDEA ARTICLE</span>
+      <h1 class="serif" style="font-size:32px;margin:14px 0 16px;line-height:1.15;">${it[0]}</h1>
+      <img src="${EXT[0]}" style="border-radius:18px;height:280px;object-fit:cover;width:100%;margin-bottom:20px;" alt="">
+      <p style="line-height:1.8;opacity:0.8;font-size:15px;max-width:70ch;">${it[1]} Full practical content based on real Chennai projects — materials, approximate costs, maintenance notes, where we source, and how we fold the idea into the ₹1500 elevation package. Every recommendation is buildable, not just photogenic.</p>
+      <button class="btn btn-gold" style="margin-top:24px;" onclick="window.open('https://wa.me/919042396657?text=${encodeURIComponent('I read idea: ' + it[0])}','_blank')">Enquire About This Idea</button>
+    </div>`;
+  document.getElementById('modal').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function renderFAQ() {
+  const fq = document.getElementById('faq');
+  fq.innerHTML = '';
+  faqs.forEach(f => {
+    const d = document.createElement('div');
+    d.className = 'faq-item';
+    d.innerHTML = `<div class="faq-q">${f[0]} <span style="transition:0.25s;font-size:20px;">+</span></div><div class="faq-a">${f[1]}</div>`;
+    d.onclick = () => d.classList.toggle('open');
+    fq.appendChild(d);
+  });
+}
+
+function sendWA() {
+  const n = document.getElementById('cname').value || 'Client';
+  const p = document.getElementById('cphone').value || '';
+  const s = document.getElementById('cservice').value;
+  const m = document.getElementById('cmsg').value || '';
+  const text = `Name: ${n}%0APhone: ${p}%0AService: ${s}%0AMessage: ${m}`;
+  window.open(`https://wa.me/919042396657?text=${text}`, '_blank');
+}
+
+/* ========== NAVIGATION ========== */
+function goPage(p) {
+  document.querySelectorAll('.page').forEach(pg => pg.classList.remove('active'));
+  document.getElementById('page-' + p).classList.add('active');
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.classList.toggle('active', a.dataset.p === p);
+  });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  closeModal();
+  document.getElementById('navLinks').classList.remove('open');
+  // re-trigger reveals
+  setTimeout(observeReveals, 50);
+}
+
+/* ========== MOBILE MENU ========== */
+document.getElementById('menuToggle').addEventListener('click', () => {
+  document.getElementById('navLinks').classList.toggle('open');
+});
+
+/* ========== SCROLL REVEAL ========== */
+function observeReveals() {
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('visible');
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(el => io.observe(el));
+}
+
+/* ========== LIGHT TILT ON DESKTOP ========== */
+if (window.matchMedia('(pointer:fine)').matches) {
+  document.addEventListener('mousemove', (e) => {
+    document.querySelectorAll('.tilt').forEach(card => {
+      const r = card.getBoundingClientRect();
+      const x = e.clientX - r.left;
+      const y = e.clientY - r.top;
+      if (x < 0 || y < 0 || x > r.width || y > r.height) {
+        card.style.transform = '';
+        return;
+      }
+      const rx = ((y / r.height) - 0.5) * -6;
+      const ry = ((x / r.width) - 0.5) * 6;
+      card.style.transform = `perspective(800px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-4px)`;
+    });
+  });
+}
+
+/* ========== THEME TOGGLE ========== */
+(function() {
+  const root = document.documentElement;
+  const saved = localStorage.getItem('raj-theme');
+  if (saved === 'light') root.setAttribute('data-theme', 'light');
+  else root.removeAttribute('data-theme');
+
+  const btn = document.getElementById('themeToggle');
+  if (btn) {
+    btn.addEventListener('click', () => {
+      const isLight = root.getAttribute('data-theme') === 'light';
+      if (isLight) {
+        root.removeAttribute('data-theme');
+        localStorage.setItem('raj-theme', 'dark');
+      } else {
+        root.setAttribute('data-theme', 'light');
+        localStorage.setItem('raj-theme', 'light');
+      }
+    });
+  }
+})();
+
+/* ========== INIT ========== */
+renderHouses();
+renderServices();
+renderIdeas();
+renderFAQ();
+observeReveals();
+</script>
+</body>
+</html>
